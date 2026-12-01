@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 76 | 16 |
+| 77 | 16 |
 
 ---
 
@@ -22,7 +22,7 @@
 - [games](#games) (4)
 - [greedy](#greedy) (13)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (42)
+- [implementation](#implementation) (43)
 - [math](#math) (24)
 - [number theory](#number-theory) (4)
 - [sortings](#sortings) (3)
@@ -143,6 +143,7 @@
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
 | 116A | [Tram](https://codeforces.com/contest/116/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/116/A%20-%20Tram/solution.txt) |
 | 136A | [Presents](https://codeforces.com/contest/136/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/136/A%20-%20Presents/solution.txt) |
+| 144A | [Arrival of the General](https://codeforces.com/contest/144/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/144/A%20-%20Arrival%20of%20the%20General/solution.txt) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.txt) |
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/158/A%20-%20Next%20Round/solution.txt) |
 | 200B | [Drinks](https://codeforces.com/contest/200/problem/B) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/200/B%20-%20Drinks/solution.txt) |
