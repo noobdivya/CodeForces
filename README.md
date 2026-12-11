@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 81 | 16 |
+| 82 | 16 |
 
 ---
 
@@ -22,11 +22,11 @@
 - [games](#games) (4)
 - [greedy](#greedy) (14)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (45)
+- [implementation](#implementation) (46)
 - [math](#math) (26)
 - [number theory](#number-theory) (4)
-- [sortings](#sortings) (4)
-- [strings](#strings) (15)
+- [sortings](#sortings) (5)
+- [strings](#strings) (16)
 - [two pointers](#two-pointers) (3)
 
 ---
@@ -145,6 +145,7 @@
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
 | 116A | [Tram](https://codeforces.com/contest/116/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/116/A%20-%20Tram/solution.txt) |
 | 136A | [Presents](https://codeforces.com/contest/136/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/136/A%20-%20Presents/solution.txt) |
+| 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
 | 144A | [Arrival of the General](https://codeforces.com/contest/144/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/144/A%20-%20Arrival%20of%20the%20General/solution.txt) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.txt) |
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/158/A%20-%20Next%20Round/solution.txt) |
@@ -228,6 +229,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.txt) |
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.txt) |
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
@@ -241,6 +243,7 @@
 | 59A | [Word](https://codeforces.com/contest/59/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/59/A%20-%20Word/solution.txt) |
 | 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.txt) |
 | 112A | [Petya and Strings](https://codeforces.com/contest/112/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/112/A%20-%20Petya%20and%20Strings/solution.txt) |
+| 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.txt) |
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.txt) |
 | 281A | [Word Capitalization](https://codeforces.com/contest/281/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/281/A%20-%20Word%20Capitalization/solution.txt) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Go](https://github.com/Divyarao0/CodeForces/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.txt) |
