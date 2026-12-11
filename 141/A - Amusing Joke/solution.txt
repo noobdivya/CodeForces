@@ -1,0 +1,32 @@
+package main
+ 
+import (
+    "fmt"
+    "sort"
+)
+ 
+func sortString(s string) string {
+    chars := []rune(s)
+ 
+    sort.Slice(chars, func(i, j int) bool {
+        return chars[i] < chars[j]
+    })
+ 
+    return string(chars)
+}
+ 
+func main() {
+    var guest, host, pile string
+ 
+    fmt.Scan(&guest)
+    fmt.Scan(&host)
+    fmt.Scan(&pile)
+ 
+    combined := guest + host
+ 
+    if sortString(combined) == sortString(pile) {
+        fmt.Println("YES")
+    } else {
+        fmt.Println("NO")
+    }
+}
